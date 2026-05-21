@@ -1,0 +1,30 @@
+# Keywords to search for in GitHub issues.
+# Format:  keyword text
+#          keyword text::severity   (override auto-detected severity)
+#
+# Severity values: critical | high | medium | low
+# If no ::severity is given, severity is inferred from the keyword itself.
+# Lines starting with # are ignored.
+
+# ── Supply-chain specific ───────────────────────────────────────────────────
+supply-chain attack
+supply chain compromise
+dependency confusion
+typosquatting
+package hijack
+compromised package
+malicious package
+backdoor::critical
+
+# ── Exploitation ─────────────────────────────────────────────────────────────
+remote code execution
+arbitrary code execution
+privilege escalation
+zero-day
+exploit
+
+# ── Credential / secret exposure ─────────────────────────────────────────────
+hardcoded secret::medium
+api key exposed::medium
+token leak::medium
+credential exposure::medium

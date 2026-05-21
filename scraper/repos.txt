@@ -1,0 +1,129 @@
+# Repositories to monitor — generated from requirements.txt
+# Each line can be owner/repo or a full https://github.com/... URL.
+# Lines starting with # are ignored.
+
+# ── LLM providers ─────────────────────────────────────────────────────────────
+anthropics/anthropic-sdk-python
+groq/groq-python
+mistralai/client-python
+ollama/ollama-python
+openai/openai-python
+googleapis/python-genai
+IBM/watsonx-ai-samples
+
+# ── MCP / model context protocol ─────────────────────────────────────────────
+modelcontextprotocol/python-sdk
+
+# ── AWS / cloud storage ───────────────────────────────────────────────────────
+boto/boto3
+boto/botocore
+boto/s3transfer
+terricain/aioboto3
+aio-libs/aiobotocore
+
+# ── HTTP stack ────────────────────────────────────────────────────────────────
+encode/httpx
+encode/httpcore
+florimondmanca/httpx-sse
+python-hyper/h11
+psf/requests
+urllib3/urllib3
+
+# ── Async / networking ────────────────────────────────────────────────────────
+aio-libs/aiohttp
+aio-libs/aiohappyeyeballs
+aio-libs/aiosignal
+aio-libs/async-timeout
+aio-libs/frozenlist
+aio-libs/multidict
+aio-libs/yarl
+agronholm/anyio
+python-trio/sniffio
+Tinche/aiofiles
+omnilib/aioitertools
+python-websockets/websockets
+
+# ── Web frameworks (encode/starlette stack) ───────────────────────────────────
+encode/starlette
+encode/uvicorn
+sysid/sse-starlette
+Kludex/python-multipart
+
+# ── Pydantic / validation ─────────────────────────────────────────────────────
+pydantic/pydantic
+pydantic/pydantic-settings
+pydantic/jiter
+
+# ── HuggingFace ───────────────────────────────────────────────────────────────
+huggingface/transformers
+huggingface/tokenizers
+huggingface/safetensors
+huggingface/huggingface_hub
+
+# ── OpenAI tokenisation ───────────────────────────────────────────────────────
+openai/tiktoken
+
+# ── Google / OpenTelemetry ────────────────────────────────────────────────────
+googleapis/google-auth-library-python
+open-telemetry/opentelemetry-python
+
+# ── CLI / output ──────────────────────────────────────────────────────────────
+pallets/click
+fastapi/typer
+Textualize/rich
+tqdm/tqdm
+tartley/colorama
+pygments/pygments
+
+# ── Serialisation / schemas ───────────────────────────────────────────────────
+yaml/pyyaml
+python-jsonschema/jsonschema
+python-jsonschema/referencing
+ultrajson/ultrajson
+pallets/jinja
+pallets/markupsafe
+
+# ── Cryptography / auth ───────────────────────────────────────────────────────
+pyca/cryptography
+jpadilla/pyjwt
+pyasn1/pyasn1
+python-cffi/cffi
+certifi/python-certifi
+
+# ── Data / numerics ───────────────────────────────────────────────────────────
+numpy/numpy
+pandas-dev/pandas
+
+# ── Storage / caching ─────────────────────────────────────────────────────────
+redis/redis-py
+fsspec/filesystem_spec
+
+# ── Python stdlib extensions ──────────────────────────────────────────────────
+python-attrs/attrs
+annotated-types/annotated-types
+python/importlib_metadata
+python/typing_extensions
+crate-py/rpds
+jaraco/zipp
+alexmojaki/eval_type_backport
+
+# ── Utilities ─────────────────────────────────────────────────────────────────
+theskumar/python-dotenv
+tox-dev/py-filelock
+jd/tenacity
+mrabarnett/mrab-regex
+GrahamDumpleton/wrapt
+giampaolo/psutil
+python-distro/distro
+rr-/docstring_parser
+dateutil/dateutil
+jmespath/jmespath.py
+astanin/python-tabulate
+tkem/cachetools
+kjd/idna
+jawah/charset_normalizer
+pypa/packaging
+benjaminp/six
+executablebooks/markdown-it-py
+fastapi/annotated-doc
+wildfoundry/dataplicity-lomond

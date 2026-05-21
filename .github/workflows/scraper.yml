@@ -1,0 +1,44 @@
+name: Security Monitor Scraper
+
+on:
+  # Run automatically every 4 hours (at minute 0).
+  # Note: GitHub may fire this up to ~15 min late during high load.
+  schedule:
+    - cron: "0 */4 * * *"
+  # Allow manual runs from the Actions tab
+  workflow_dispatch:
+
+jobs:
+  scrape:
+    name: Scrape GitHub issues
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: scraper/requirements.txt
+
+      - name: Install dependencies
+        run: pip install -r scraper/requirements.txt
+
+      # Write the Firebase service account JSON from the secret to a temp file.
+      # The file is created inside scraper/ so the relative default path works.
+      - name: Write Firebase service account key
+        run: echo '${{ secrets.FIREBASE_SERVICE_ACCOUNT }}' > scraper/serviceAccount.json
+
+      - name: Run scraper
+        env:
+          GH_PAT: ${{ secrets.GH_PAT }}
+          FIREBASE_SERVICE_ACCOUNT_PATH: scraper/serviceAccount.json
+        run: python scraper/scraper.py
+
+      # Clean up the key file so it isn't left in the runner's workspace
+      - name: Remove service account key
+        if: always()
+        run: rm -f scraper/serviceAccount.json

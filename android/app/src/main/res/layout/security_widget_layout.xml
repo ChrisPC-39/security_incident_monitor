@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Security Monitor — 2 × 1 pill widget.
+
+    The outer FrameLayout is transparent and fills whatever space the
+    launcher allocates (could be 1 or 2 cells tall depending on the device).
+    The inner LinearLayout is the actual pill — it uses wrap_content height
+    so it stays compact regardless of the outer container size.
+
+    Background drawable and text colours are set programmatically
+    in SecurityWidgetProvider based on night mode + alert state.
+-->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/widget_outer"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@android:color/transparent">
+
+    <!-- The pill — height is driven by content, not by the cell size -->
+    <LinearLayout
+        android:id="@+id/widget_root"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingStart="18dp"
+        android:paddingEnd="4dp"
+        android:paddingTop="10dp"
+        android:paddingBottom="10dp"
+        android:gravity="center_vertical"
+        android:background="@drawable/widget_bg_clear_light">
+
+        <!-- Status text: "No issues" or "3 issues found" -->
+        <TextView
+            android:id="@+id/widget_status_text"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="No issues"
+            android:textColor="#1C1C1E"
+            android:textSize="13sp"
+            android:textStyle="bold"
+            android:maxLines="1"
+            android:ellipsize="end" />
+
+        <!-- Refresh button ↺ -->
+        <TextView
+            android:id="@+id/widget_refresh_button"
+            android:layout_width="36dp"
+            android:layout_height="36dp"
+            android:text="&#8635;"
+            android:textColor="#661C1C1E"
+            android:textSize="18sp"
+            android:gravity="center"
+            android:background="@android:color/transparent"
+            android:contentDescription="Refresh" />
+
+    </LinearLayout>
+
+</FrameLayout>

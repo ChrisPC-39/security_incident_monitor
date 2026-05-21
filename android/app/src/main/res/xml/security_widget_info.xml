@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Widget provider metadata — 2 columns × 1 row.
+    Cell formula: (n × 74) - 2 dp
+      2 cols → 146dp wide, 1 row → 72dp tall
+    targetCellWidth/Height are used on API 31+; minWidth/minHeight
+    are the fallback for older launchers.
+    updatePeriodMillis is capped at 1800000ms by Android.
+    Actual hourly refresh is handled by WorkManager.
+-->
+<appwidget-provider xmlns:android="http://schemas.android.com/apk/res/android"
+    android:minWidth="146dp"
+    android:minHeight="40dp"
+    android:targetCellWidth="2"
+    android:targetCellHeight="1"
+    android:updatePeriodMillis="3600000"
+    android:initialLayout="@layout/security_widget_layout"
+    android:resizeMode="horizontal"
+    android:widgetCategory="home_screen" />
